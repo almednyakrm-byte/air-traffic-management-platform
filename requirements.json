@@ -1,0 +1,43 @@
+{
+  "project_name": "منصة إدارة الملاحة الجوية",
+  "project_type": "flight_management_system",
+  "color_palette": "slate-900 and indigo-500",
+  "modules": [
+    "رحلات",
+    "طائرات",
+    "موظفون"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_flights",
+    "flight_details",
+    "list_aircraft",
+    "aircraft_details",
+    "list_staff",
+    "staff_details"
+  ],
+  "permissions": {
+    "guest": [
+      "login",
+      "register"
+    ],
+    "user": [
+      "index",
+      "list_flights",
+      "flight_details",
+      "list_aircraft",
+      "aircraft_details"
+    ],
+    "admin": [
+      "index",
+      "list_flights",
+      "flight_details",
+      "list_aircraft",
+      "aircraft_details",
+      "list_staff",
+      "staff_details"
+    ]
+  }
+}
